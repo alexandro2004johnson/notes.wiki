@@ -1,1 +1,1 @@
-after this class i am going to play baseball
+[fix](https://github.com/alexandro2004johnson/notes/wiki/Home/_edit)after this class i am going to play baseball
