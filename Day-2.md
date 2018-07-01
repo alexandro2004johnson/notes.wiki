@@ -1,0 +1,1 @@
+I learned to be sure to watch the videos over and over so that I get it and see if there are any problems when one comes up. This gets pretty easy once you get it and I kinda like it
